@@ -55,9 +55,9 @@ Need help? Open an issue in any repository or reach out on Telegram.
 <!-- CONTRIBUTORS_START -->
 <div align="center">
 <p>
-  <a href="https://github.com/TheWildJames" title="TheWildJames (4131 contributions)"><img src="https://github.com/TheWildJames.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
-  <a href="https://github.com/jimsterino98" title="jimsterino98 (1284 contributions)"><img src="https://github.com/jimsterino98.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
-  <a href="https://github.com/fatalcoder524" title="fatalcoder524 (528 contributions)"><img src="https://github.com/fatalcoder524.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/TheWildJames" title="TheWildJames (4135 contributions)"><img src="https://github.com/TheWildJames.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/jimsterino98" title="jimsterino98 (1286 contributions)"><img src="https://github.com/jimsterino98.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/fatalcoder524" title="fatalcoder524 (547 contributions)"><img src="https://github.com/fatalcoder524.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/luigimak" title="luigimak (77 contributions)"><img src="https://github.com/luigimak.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/ahmed-alnassif" title="ahmed-alnassif (23 contributions)"><img src="https://github.com/ahmed-alnassif.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/cawilliamson" title="cawilliamson (13 contributions)"><img src="https://github.com/cawilliamson.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
@@ -85,6 +85,7 @@ Need help? Open an issue in any repository or reach out on Telegram.
   <a href="https://github.com/FixeQD" title="FixeQD (1 contributions)"><img src="https://github.com/FixeQD.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/hdigger" title="hdigger (1 contributions)"><img src="https://github.com/hdigger.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/huangdihd" title="huangdihd (1 contributions)"><img src="https://github.com/huangdihd.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/LingLuo17" title="LingLuo17 (1 contributions)"><img src="https://github.com/LingLuo17.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/maicol07" title="maicol07 (1 contributions)"><img src="https://github.com/maicol07.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/masonia2" title="masonia2 (1 contributions)"><img src="https://github.com/masonia2.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/mgihriprayogi" title="mgihriprayogi (1 contributions)"><img src="https://github.com/mgihriprayogi.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
@@ -93,8 +94,8 @@ Need help? Open an issue in any repository or reach out on Telegram.
   <a href="https://github.com/sarreos" title="sarreos (1 contributions)"><img src="https://github.com/sarreos.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/SSS1981-op" title="SSS1981-op (1 contributions)"><img src="https://github.com/SSS1981-op.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
 </p>
-<p><sub><b>37</b> contributors &middot; updated 2026-12-31</sub></p>
-<p><sub>@TheWildJames, @jimsterino98, @fatalcoder524, @luigimak, @ahmed-alnassif, @cawilliamson, @MiRinChan, @dathtd119, @xmicro, @Bouteillepleine, @poqdavid, @liqideqq, @nullptr-t-oss, @GlitchedCode922, @RamuSriram, @ukriu, @Fede2782, @ReeViiS69, @sakfi, @soranerai, @TheSillyOk, @UmiSlat, @Avocadosheep, @backslashxx, @brunoanc, @Dawid2849, @djkcyl, @FixeQD, @hdigger, @huangdihd, @maicol07, @masonia2, @mgihriprayogi, @notmarek, @pratikkabra143, @sarreos, @SSS1981-op</sub></p>
+<p><sub><b>38</b> contributors &middot; updated 2027-01-01</sub></p>
+<p><sub>@TheWildJames, @jimsterino98, @fatalcoder524, @luigimak, @ahmed-alnassif, @cawilliamson, @MiRinChan, @dathtd119, @xmicro, @Bouteillepleine, @poqdavid, @liqideqq, @nullptr-t-oss, @GlitchedCode922, @RamuSriram, @ukriu, @Fede2782, @ReeViiS69, @sakfi, @soranerai, @TheSillyOk, @UmiSlat, @Avocadosheep, @backslashxx, @brunoanc, @Dawid2849, @djkcyl, @FixeQD, @hdigger, @huangdihd, @LingLuo17, @maicol07, @masonia2, @mgihriprayogi, @notmarek, @pratikkabra143, @sarreos, @SSS1981-op</sub></p>
 </div>
 <!-- CONTRIBUTORS_END -->
 
