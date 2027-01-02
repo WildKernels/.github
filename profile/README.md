@@ -55,16 +55,16 @@ Need help? Open an issue in any repository or reach out on Telegram.
 <!-- CONTRIBUTORS_START -->
 <div align="center">
 <p>
-  <a href="https://github.com/TheWildJames" title="TheWildJames (4135 contributions)"><img src="https://github.com/TheWildJames.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
-  <a href="https://github.com/jimsterino98" title="jimsterino98 (1286 contributions)"><img src="https://github.com/jimsterino98.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
-  <a href="https://github.com/fatalcoder524" title="fatalcoder524 (547 contributions)"><img src="https://github.com/fatalcoder524.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/TheWildJames" title="TheWildJames (4136 contributions)"><img src="https://github.com/TheWildJames.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/jimsterino98" title="jimsterino98 (1290 contributions)"><img src="https://github.com/jimsterino98.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/fatalcoder524" title="fatalcoder524 (566 contributions)"><img src="https://github.com/fatalcoder524.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/luigimak" title="luigimak (77 contributions)"><img src="https://github.com/luigimak.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/ahmed-alnassif" title="ahmed-alnassif (23 contributions)"><img src="https://github.com/ahmed-alnassif.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/cawilliamson" title="cawilliamson (13 contributions)"><img src="https://github.com/cawilliamson.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/MiRinChan" title="MiRinChan (13 contributions)"><img src="https://github.com/MiRinChan.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/dathtd119" title="dathtd119 (11 contributions)"><img src="https://github.com/dathtd119.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/xmicro" title="xmicro (11 contributions)"><img src="https://github.com/xmicro.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
-  <a href="https://github.com/Bouteillepleine" title="Bouteillepleine (8 contributions)"><img src="https://github.com/Bouteillepleine.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
+  <a href="https://github.com/Bouteillepleine" title="Bouteillepleine (9 contributions)"><img src="https://github.com/Bouteillepleine.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/poqdavid" title="poqdavid (5 contributions)"><img src="https://github.com/poqdavid.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/liqideqq" title="liqideqq (4 contributions)"><img src="https://github.com/liqideqq.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/nullptr-t-oss" title="nullptr-t-oss (4 contributions)"><img src="https://github.com/nullptr-t-oss.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
@@ -94,7 +94,7 @@ Need help? Open an issue in any repository or reach out on Telegram.
   <a href="https://github.com/sarreos" title="sarreos (1 contributions)"><img src="https://github.com/sarreos.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
   <a href="https://github.com/SSS1981-op" title="SSS1981-op (1 contributions)"><img src="https://github.com/SSS1981-op.png?size=80" width="50" height="50" alt="" style="border-radius:50%; margin:2px;" /></a>
 </p>
-<p><sub><b>38</b> contributors &middot; updated 2027-01-01</sub></p>
+<p><sub><b>38</b> contributors &middot; updated 2027-01-02</sub></p>
 <p><sub>@TheWildJames, @jimsterino98, @fatalcoder524, @luigimak, @ahmed-alnassif, @cawilliamson, @MiRinChan, @dathtd119, @xmicro, @Bouteillepleine, @poqdavid, @liqideqq, @nullptr-t-oss, @GlitchedCode922, @RamuSriram, @ukriu, @Fede2782, @ReeViiS69, @sakfi, @soranerai, @TheSillyOk, @UmiSlat, @Avocadosheep, @backslashxx, @brunoanc, @Dawid2849, @djkcyl, @FixeQD, @hdigger, @huangdihd, @LingLuo17, @maicol07, @masonia2, @mgihriprayogi, @notmarek, @pratikkabra143, @sarreos, @SSS1981-op</sub></p>
 </div>
 <!-- CONTRIBUTORS_END -->
